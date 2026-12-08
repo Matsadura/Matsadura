@@ -50,8 +50,8 @@
 ║
 ║  ▰ <a href="https://github.com/Matsadura/AIZ-Protocol">WebServ</a>          — HTTP/1.1 web server in C++98
 ║  ▰ <a href="https://github.com/Matsadura/Inception">Inception</a>        — Multi-container Docker infrastructure (Nginx, MariaDB, Redis)
-║  ▰ <a href="https://github.com/Matsadura/Cub3D">Cub3D</a>            — C raycasting game engine
-║  ▰ <a href="https://github.com/Matsadura/so_long">So Long</a>          — 2D C game (with WebAssembly/SDL2 port)
+║  ▰ <a href="https://matsadura.github.io/Cub3D/">Cub3D</a>            — C raycasting game engine
+║  ▰ <a href="https://matsadura.github.io/so_long">So Long</a>          — 2D C game (with WebAssembly/SDL2 port)
 ║  ▰ <a href="https://github.com/Matsadura/minishell">Minishell</a>        — Custom UNIX shell implementation
 ║  ▰ <a href="https://github.com/Matsadura/philosophers">Philosophers</a>     — Multithreading & synchronization
 ║  ▰ <a href="https://github.com/Matsadura/push_swap">Push Swap</a>        — Sorting algorithm optimization
