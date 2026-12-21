@@ -48,11 +48,11 @@
 
 ╔══╡ root:~$ ls ~/42_1337_UM6P ║══════▣▣▣
 ║
-║  ▰ <a href="https://github.com/Matsadura/AIZ-Protocol">WebServ</a>          — HTTP/1.1 web server in C++98
-║  ▰ <a href="https://github.com/Matsadura/Inception">Inception</a>        — Multi-container Docker infrastructure (Nginx, MariaDB, Redis)
+║  ▰ <a href="https://github.com/Matsadura/AIZ-Protocol">Qantara</a>          — HTTP/1.1 web server in C++98
+║  ▰ <a href="https://github.com/Matsadura/Kisbah">Kisbah</a>        — Multi-container Docker infrastructure (Nginx, MariaDB, Redis)
 ║  ▰ <a href="https://matsadura.github.io/Cub3D/">Cub3D</a>            — C raycasting game engine
 ║  ▰ <a href="https://matsadura.github.io/so_long">So Long</a>          — 2D C game (with WebAssembly/SDL2 port)
-║  ▰ <a href="https://github.com/Matsadura/minishell">Minishell</a>        — Custom UNIX shell implementation
+║  ▰ <a href="https://github.com/Matsadura/13sh">13sh</a>        — Custom UNIX shell implementation
 ║  ▰ <a href="https://github.com/Matsadura/philosophers">Philosophers</a>     — Multithreading & synchronization
 ║  ▰ <a href="https://github.com/Matsadura/push_swap">Push Swap</a>        — Sorting algorithm optimization
 ║  ▰ <a href="https://github.com/Matsadura/pipex">Pipex</a>            — UNIX pipe mechanism
